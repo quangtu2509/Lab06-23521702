@@ -1,65 +1,116 @@
-import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <main className="container">
+      <div style={{ textAlign: "center", padding: "3rem 0" }}>
+        <h1 style={{ fontSize: "2.5rem", color: "var(--primary)" }}>
+          Báo cáo Lab 6: Advanced Next.js
+        </h1>
+        <p style={{ color: "#666" }}>
+          Tổng hợp bài tập thực hành về Routing, Rendering, Optimization và
+          React 19
+        </p>
+      </div>
+
+      <div className="grid">
+        {/* Exercise 1 */}
+        <div className="card">
+          <h3>Exercise 1: Dynamic Blog</h3>
+          <p>
+            <strong>Công nghệ:</strong> Pages Router, SSG, getStaticProps.
           </p>
+          <p style={{ fontSize: "0.9rem", color: "#666" }}>
+            Hệ thống blog tĩnh với tính năng tạo trang động.
+          </p>
+          <Link href="/blog" className="btn">
+            Truy cập Ex 1
+          </Link>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        {/* Exercise 2 */}
+        <div className="card">
+          <h3>Exercise 2: Dashboard</h3>
+          <p>
+            <strong>Công nghệ:</strong> App Router, Server/Client Components.
+          </p>
+          <p style={{ fontSize: "0.9rem", color: "#666" }}>
+            Giao diện Dashboard kết hợp dữ liệu server và tương tác client.
+          </p>
+          <Link href="/dashboard" className="btn">
+            Truy cập Ex 2
+          </Link>
         </div>
-      </main>
-    </div>
+
+        {/* Exercise 3 */}
+        <div className="card" style={{ borderLeft: "4px solid #f5a623" }}>
+          <h3>Exercise 3: Secure API</h3>
+          <p>
+            <strong>Công nghệ:</strong> API Routes, Middleware.
+          </p>
+          <p style={{ fontSize: "0.9rem", color: "#666" }}>
+            Endpoint bảo mật.{" "}
+            <em>(Lưu ý: Click trực tiếp sẽ báo lỗi 401 nếu không có Header)</em>
+            .
+          </p>
+          <Link href="/api/secret" className="btn" target="_blank">
+            Test Link API
+          </Link>
+        </div>
+
+        {/* Exercise 4 */}
+        <div className="card">
+          <h3>Exercise 4: Optimization</h3>
+          <p>
+            <strong>Công nghệ:</strong> Next/Image, Next/Font.
+          </p>
+          <p style={{ fontSize: "0.9rem", color: "#666" }}>
+            So sánh hiệu năng render ảnh và font chữ, tránh Layout Shift.
+          </p>
+          <Link href="/optimization" className="btn">
+            Truy cập Ex 4
+          </Link>
+        </div>
+
+        {/* Small Project */}
+        <div className="card" style={{ borderLeft: "4px solid #7928ca" }}>
+          <h3>Small Project: AI KB</h3>
+          <p>
+            <strong>Công nghệ:</strong> Streaming UI, Mock RAG.
+          </p>
+          <p style={{ fontSize: "0.9rem", color: "#666" }}>
+            Giao diện hỏi đáp tài liệu thông minh mô phỏng AI.
+          </p>
+          <Link href="/ai-kb" className="btn">
+            Vào Project AI
+          </Link>
+        </div>
+
+        {/* Advanced */}
+        <div className="card" style={{ borderLeft: "4px solid #ff0080" }}>
+          <h3>Advanced: React 19</h3>
+          <p>
+            <strong>Công nghệ:</strong> React Compiler, Server Actions.
+          </p>
+          <p style={{ fontSize: "0.9rem", color: "#666" }}>
+            Demo công nghệ mới nhất: Tự động tối ưu và Form Action.
+          </p>
+          <Link href="/advanced" className="btn">
+            Xem Demo React 19
+          </Link>
+        </div>
+      </div>
+
+      <footer
+        style={{
+          marginTop: "3rem",
+          textAlign: "center",
+          fontSize: "0.8rem",
+          color: "#999",
+        }}
+      >
+        Lab 6 - Advanced Next.js Framework Architecture
+      </footer>
+    </main>
   );
 }

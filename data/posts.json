@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "title": "Giới thiệu Next.js",
+    "content": "Next.js là framework React..."
+  },
+  {
+    "id": "2",
+    "title": "Rendering Strategies",
+    "content": "CSR, SSR, SSG, ISR là gì..."
+  },
+  {
+    "id": "3",
+    "title": "Routing System",
+    "content": "File-based routing rất mạnh mẽ..."
+  },
+  {
+    "id": "4",
+    "title": "API Routes",
+    "content": "Tạo API backend ngay trong Next.js..."
+  },
+  {
+    "id": "5",
+    "title": "Optimization",
+    "content": "Tối ưu hình ảnh và font chữ..."
+  },
+  {
+    "id": "6",
+    "title": "Bài viết mới test Fallback",
+    "content": "Nội dung này được thêm nóng!"
+  }
+]
